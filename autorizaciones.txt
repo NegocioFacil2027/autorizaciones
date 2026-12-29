@@ -1,2 +1,3 @@
 # codigo = fecha de vencimiento
+#tienda Adrian cd juarez
 4D7D973B = 2027-01-29
